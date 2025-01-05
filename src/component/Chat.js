@@ -65,9 +65,10 @@ const styles = {
     backgroundColor: '#121212', // Dark background
     padding: '20px',
     borderRadius: '8px',
-    width: '400px',
+    width: '500px',
     margin: 'auto',
-    color: '#FFFFFF', // White text for better contrast
+    marginTop: '400px',
+    color: '#FFFFFF', 
     fontFamily: 'Arial, sans-serif',
   },
   messagesContainer: {
